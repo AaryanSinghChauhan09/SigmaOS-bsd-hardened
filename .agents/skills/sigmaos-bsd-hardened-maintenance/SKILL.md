@@ -1,6 +1,6 @@
 ---
 name: sigmaos-bsd-hardened-maintenance
-description: Maintain SigmaOS-bsd-hardened (system): SigmaOS BSD Hardened - Security-hardened BSD with ASLR and canary verification
+description: "Maintain SigmaOS-bsd-hardened (system): SigmaOS BSD Hardened - Security-hardened BSD with ASLR and canary verification"
 ---
 
 # SigmaOS-bsd-hardened Maintenance & Parity Skill
