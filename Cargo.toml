@@ -3,7 +3,7 @@ name = "sigmaos_bsd_hardened"
 version = "0.1.0"
 edition = "2021"
 license = "GPL-3.0-or-later"
-description = "SigmaOS bsd-hardened component"
+description = "SigmaOS BSD Hardened - Security-hardened BSD with ASLR and canary verification"
 
 [lib]
 name = "sigmaos_bsd_hardened"
