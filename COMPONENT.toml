@@ -1,6 +1,6 @@
 [component]
 name = "SigmaOS-bsd-hardened"
-description = "SigmaOS BSD Hardened - Security-hardened BSD with ASLR and canary verification"
+description = "BSD Hardened - Security-hardened BSD with ASLR and canary verification"
 language = "rust"
 license = "GPL-3.0-or-later"
 version = "0.1.0"

@@ -1,10 +1,10 @@
 # SigmaOS-bsd-hardened
 
-SigmaOS BSD Hardened - Security-hardened BSD with ASLR and canary verification
+BSD Hardened - Security-hardened BSD with ASLR and canary verification
 
 ## Overview
 
-`SigmaOS-bsd-hardened` — SigmaOS BSD Hardened - Security-hardened BSD with ASLR and canary verification. It follows the fleet-wide
+`SigmaOS-bsd-hardened` — BSD Hardened - Security-hardened BSD with ASLR and canary verification. It follows the fleet-wide
 engineering principles: single responsibility, fail-fast errors, secure
 defaults, AAA-tested code, and SigmaOS identity only.
 

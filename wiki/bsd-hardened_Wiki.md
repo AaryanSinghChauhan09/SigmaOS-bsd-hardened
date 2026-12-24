@@ -1,6 +1,6 @@
 # SigmaOS-bsd-hardened Component Wiki
 
-SigmaOS BSD Hardened - Security-hardened BSD with ASLR and canary verification
+BSD Hardened - Security-hardened BSD with ASLR and canary verification
 
 ## Component contract
 

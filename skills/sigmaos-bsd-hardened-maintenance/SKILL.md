@@ -13,7 +13,7 @@ Use this skill whenever modifying `SigmaOS-bsd-hardened` code, tests, manifests,
 |-------|-------|
 | **Name** | `SigmaOS-bsd-hardened` |
 | **Kebab** | `bsd-hardened` |
-| **Description** | SigmaOS BSD Hardened - Security-hardened BSD with ASLR and canary verification |
+| **Description** | BSD Hardened - Security-hardened BSD with ASLR and canary verification |
 | **Version** | 0.1.0 |
 | **Kind** | component |
 | **Category** | Utilities |

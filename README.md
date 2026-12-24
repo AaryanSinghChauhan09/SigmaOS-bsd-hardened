@@ -1,6 +1,6 @@
 # SigmaOS-bsd-hardened
 
-- **Description:** SigmaOS BSD Hardened - Security-hardened BSD with ASLR and canary verification
+- **Description:** BSD Hardened - Security-hardened BSD with ASLR and canary verification
 - **Language:** Rust · **Maturity:** Consolidated
 - **Implementation:** Rust crate — 1 source file(s), ~128 non-empty LOC
 - **Tests:** inline/unit tests detected
